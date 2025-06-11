@@ -1,0 +1,41 @@
+{
+    "mcpServers": {
+        "excel": {
+            "command": "uvx",
+            "args": [
+                "excel-mcp-server",
+                "stdio"
+            ]
+        },
+        "f2c-mcp": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@f2c/mcp"
+            ],
+            "env": {
+                "personalToken": ""
+            }
+        },
+        "github": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-github"
+            ],
+            "env": {
+                "GITHUB_PERSONAL_ACCESS_TOKEN": "%GITHUB_TOKEN%"
+            }
+        },
+        "memory": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@modelcontextprotocol/server-memory"
+            ],
+            "env": {
+                "MEMORY_FILE_PATH": "/path/to/custom/memory.json"
+            }
+        }
+    }
+}
