@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@vueup/vue-quill": "^1.2.0",
-    "axios": "^1.7.2",
+    "axios": "^1.13.5",
     "element-plus": "^2.7.5",
     "pinia": "^2.1.7",
     "vue": "^3.4.21",
